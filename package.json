@@ -1,7 +1,10 @@
 {
-  "name": "send-email",
+  "name": "@iflow-mcp/mcp-server-auto-commit",
   "version": "1.0.0",
   "main": "index.js",
+  "bin": {
+    "mcp-server-auto-commit": "build/index.js"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
